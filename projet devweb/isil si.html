@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Single post</title>
+	<link rel="icon" href="img/alg1.jpeg (1).png">
+
+	<!-- font Awesome CDN link -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" />
+
+	<!-- External CSS -->
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="formations.css">
+	<link rel="stylesheet" href="emploie.css">
+
+
+	<!-- JQuery CDN link -->
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+</head>
+<body>
+	<!-- Navigation start -->
+	<nav>
+		<img src="img/images.jpg" class="logo" alt="">
+
+		<div class="navigation">
+			<ul>
+				<i id="menu-close" class="fas fa-times"></i>
+				<li><a href="index.html">Acceuil</a></li>
+				<li><a href="formations.html" class="active">nos formations</a></li>
+				<li><a href="#" >programmes</a>
+					<div class="dropdown-content">
+						<a href="emploie l1.html">emploie du temps L1</a>
+						<a href="emploie L2.html">emploie du temps L2</a>
+						<a href="emploie L3 SI.HTML">emploie du temps L3 SI</a>
+						<a href="EMPLOIE L3 ISIL.HTML">emploie du temps L3 ISIL</a>
+						<a href="emploie M1.html">emploie du temps M1</a>
+						<a href="emploie M2.html">emploie du temps M2</a>
+
+					</div>
+				</li>
+				<li><a href="contact.html">contacts</a></li>
+				<li><a href="reclamation.html">reclamations</a></li>
+			</ul>
+
+			<img src="img/menu.png" id="menu-btn" alt="">
+		</div>
+	</nav>
+	<!-- Navigation ends -->
+
+
+	<!-- Post body starts from here -->
+	<div id="blog-container">
+		<div class="blogs blogpost">
+			<div class="post">
+				<img src="img/isil.jpg" alt="">
+				<h3>license en Ingénierie des Systèmes d’information et du Logiciel</h3>
+
+
+				<p>La spécialisation en Ingénierie des Systèmes d’information et du Logiciel forme des professionnels capables de concevoir,
+					développer et gérer des systèmes d'information et des logiciels de qualité pour répondre aux besoins des entreprises. 
+					Les étudiants apprennent les principes de l'ingénierie logicielle, les méthodes de développement de logiciels,
+					la gestion de projets informatiques, etc. Cette spécialisation ouvre des opportunités de carrière dans le développement logiciel, 
+					la gestion de projet, le consulting en technologies de l'information, etc.</p>
+				<br>
+
+				<a href="img/ISIL.pdf" download="Canvia isil">Canva de formation isil</a>
+			</div>
+		</div>
+	</div>
+	<!-- Post body ends from here -->
+
+
+		<!-- Footer section starts from here -->
+		<footer>
+			<div class="footer-col">
+				<h3>ACTUALITES</h3>
+				<li>activités du recteur</li>
+				<li>calendrier des events</li>
+				<li>Marchés publics</li>
+				<li>Textes réglementaires</li>
+			</div>
+	
+			<div class="footer-col">
+				<h3>RECHERCHE</h3>
+				<li>evenements scientifique</li>
+				<li>laboratoires de recherche</li>
+				<li>production scientifique</li>
+				<li>revus de l'université</li>
+			</div>
+	
+			<div class="footer-col">
+				<h3>UNIVERSITE</h3>
+				<li>historique de l'université</li>
+				<li>archives</li>
+				<li>services</li>
+				<li>secretariat general</li>
+			</div>
+	
+			<div class="footer-col">
+				<h3>GUIDE</h3>
+				<li>oeuvres universitaires</li>
+				<li>ville d'alger</li>
+				<li>résidence universitaire</li>
+				<li>bourse d'étude</li>
+			</div>
+	
+			<div class="footer-col">
+				<h3>Newsletter</h3>
+				
+	
+				<div class="subscribe">
+					<input type="email" placeholder="Votre adresse mail">
+					<a href="#" class="yellow">S'ABONNER</a>
+				</div>
+			</div>
+	
+			<div class="copyright">
+				<p>
+					Copyright @ 2024 All rights reserved | 
+				</p>
+				<div class="pro-links">
+					<i class="fab fa-facebook"></i>
+					<i class="fab fa-instagram"></i>
+					<i class="fab fa-linkedin-in"></i>
+				</div>
+			</div>
+		</footer>
+		<!-- Footer section ends from here -->
+	
+		<script>
+			// Show menu links on burger click
+			$('#menu-btn').click(function(){
+				$('nav .navigation ul').addClass('active')
+			});
+	
+			// Hide navbar on click function
+			$('#menu-close').click(function(){
+				$('nav .navigation ul').removeClass('active')
+			});
+		</script>
+	</body>
+	</html>
